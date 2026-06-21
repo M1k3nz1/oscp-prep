@@ -1,0 +1,6 @@
+_sources/
+_build_repo.py
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
